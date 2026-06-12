@@ -22,7 +22,7 @@ if my_type:  # 사용자가 무언가를 입력했을 때만 실행
     elif my_type == "AB":
         st.success("AB형은 AB형에게만 수혈해 줄 수 있습니다.")
     elif my_type == "O":
-        st.success("O형은 모두 혈액형에게 수혈해 줄 수 있습니다.")
+        st.success("O형은 모든 혈액형에게 수혈해 줄 수 있습니다.")
     elif my_type == "0":
         st.warning("프로그램을 종료합니다. (웹 브라우저 탭을 닫으시면 됩니다.)")
     else:
